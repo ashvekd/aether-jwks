@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "use": "sig",
+      "alg": "RS256",
+      "kid": "evil-key-01",
+      "n": "4FN3raNU9ZTHWMWKeMYl3aWtuGkvXeSTRtM1msIrA3I9yve-XhIq-XfyEtuaXY1b25fMBGaPpmQ6_S4u6wa3txwaPaMPJUyUCN7IIIVKU4aImVK0zJ2ZYlHEbBN2XiGxN_28zyABIlTvO5nWPwnJEVzecGslkGMD6Uw-uT3cbXQH7hLSOHl0kKIS0pcS02RB0BPIEOgDq6BhIrNR95iVIgJwcaY4m3C3fRobRvA8Qcx7dnZF1Z2u_Izb0lBi_5hq4d-qhkoM6Tdg3i-5YRB3TU5Ux7OXIClO7vT91deSEgl2b87TEYNHFoQMC8dj8PfFTH3NO-L-XEj-In3tgZvhBQ",
+      "e": "AQAB"
+    }
+  ]
+}
